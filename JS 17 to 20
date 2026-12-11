@@ -1,0 +1,36 @@
+// chapTER 16 TO 20
+
+// q1
+
+// let arr = []
+
+
+// Q2
+
+// let arr = [[0,1,2,3],[1,0,1,2],[2,1,0,1]]
+// for(let i = 0 ; i < arr.length ; i++){
+
+//     document.write(arr[i], "<br>");
+
+// }
+
+// Q3
+
+// for (let i = 1 ; i <= 10; i++){
+// //     console.log(i);
+// // }
+
+// // Q4
+
+// let table = +prompt("enter a multiplication table")
+// let length = +prompt("enter a table lenght")
+// for (let i = 1  ;  i <=length; i++ ){
+//     console.log(table + " X " + i + " = " +( table * i))
+// }
+
+// Q5
+
+
+let fruit = ["apple" , "banana" , "orange" , "strawberry","peach" ]
+for(let i = 0 ; i < fruit.length ; i++){
+    document.write(fruit[i] + "<br>")
